@@ -80,8 +80,8 @@ def map_brands_extended(brand, tweet):
 # -----------------------
 # Paths (update as needed)
 # -----------------------
-TRAIN_CSV = r"C:\Users\kouse\Desktop\b.tech\7th sem\Agile\my\my\Dataset - Train.csv"
-BIGTECH_CSV = r"C:\Users\kouse\Desktop\b.tech\7th sem\Agile\my\my\all data\Bigtech - 20-09-2020 till 13-10-2020.csv"
+TRAIN_CSV = "Dataset - Train.csv"
+BIGTECH_CSV = "Bigtech - 20-09-2020 till 13-10-2020.csv"
 
 df = load_data(TRAIN_CSV, BIGTECH_CSV)
 df['clean_tweet'] = df['tweet'].apply(lambda x: clean_text(str(x)))
